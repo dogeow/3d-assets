@@ -2,7 +2,7 @@
   "sourceRevision": "5044f15b963348353399dd4ef0a1c9e675caed96",
   "totalModels": 656,
   "totalAssetFiles": 1846,
-  "transferredFiles": 395,
+  "transferredFiles": 630,
   "entries": [
     {
       "path": "assets/models/b/SM_AdobeFort.glb",
@@ -921,6 +921,744 @@
       "size": 61484,
       "sha": "539fa56dc23d2a2c5387724555f9731c486f46e9",
       "license": "来源见 SOURCES.md"
+    },
+    {
+      "path": "assets/models/b/SM_Apartment_Double_5F.glb",
+      "name": "SM_Apartment_Double_5F",
+      "category": "b",
+      "type": "model",
+      "size": 227040,
+      "sha": "26b20db2482a33bd5f7a1a973a04f41ebd9cd66c",
+      "license": "所有者原创 / 已授权公开"
+    },
+    {
+      "path": "assets/models/g/SM_Ammo_12ga.glb",
+      "name": "SM_Ammo_12ga",
+      "category": "g",
+      "type": "model",
+      "size": 12868,
+      "sha": "baf7338aef451eb6c52f60ad2d7497d7b660b3f2",
+      "license": "所有者原创 / 已授权公开"
+    },
+    {
+      "path": "assets/models/i/air_compressor_01.glb",
+      "name": "air_compressor_01",
+      "category": "i",
+      "type": "model",
+      "size": 25912,
+      "sha": "29d5ef2d2c491f26452764ee4ed9b3c81c561dbc",
+      "license": "所有者原创 / 已授权公开"
+    },
+    {
+      "path": "assets/models/w/SM_ATT_Mag_AR_Extended.glb",
+      "name": "SM_ATT_Mag_AR_Extended",
+      "category": "w",
+      "type": "model",
+      "size": 11708,
+      "sha": "ba419bdd38d28e637a7c8e608764c63ea2068658",
+      "license": "所有者原创 / 已授权公开"
+    },
+    {
+      "path": "assets/models/b/SM_Apartment_LPlan_3F.glb",
+      "name": "SM_Apartment_LPlan_3F",
+      "category": "b",
+      "type": "model",
+      "size": 114288,
+      "sha": "3dd2dcc481f21914be10efa22f55fa23e1e67760",
+      "license": "所有者原创 / 已授权公开"
+    },
+    {
+      "path": "assets/models/p/SM_Bougainvillea_Trellis.glb",
+      "name": "SM_Bougainvillea_Trellis",
+      "category": "p",
+      "type": "model",
+      "size": 203052,
+      "sha": "5efb07b7def014a90370595e6bb50b1451e48063",
+      "license": "所有者原创 / 已授权公开"
+    },
+    {
+      "path": "assets/models/i/car_jack_stands_01.glb",
+      "name": "car_jack_stands_01",
+      "category": "i",
+      "type": "model",
+      "size": 17964,
+      "sha": "d1f5866ab013b60620fbda8df62edcfc4968030b",
+      "license": "所有者原创 / 已授权公开"
+    },
+    {
+      "path": "assets/models/g/SM_Ammo_45ACP.glb",
+      "name": "SM_Ammo_45ACP",
+      "category": "g",
+      "type": "model",
+      "size": 12936,
+      "sha": "879d0061482cfec40ee99fef1aa4e3385f01c53f",
+      "license": "所有者原创 / 已授权公开"
+    },
+    {
+      "path": "assets/models/p/SM_BrickKiln.glb",
+      "name": "SM_BrickKiln",
+      "category": "p",
+      "type": "model",
+      "size": 25672,
+      "sha": "b0fb1338e7a298f04ce86b79223561986dcc7110",
+      "license": "所有者原创 / 已授权公开"
+    },
+    {
+      "path": "assets/models/w/SM_ATT_Mag_AR_QuickDraw.glb",
+      "name": "SM_ATT_Mag_AR_QuickDraw",
+      "category": "w",
+      "type": "model",
+      "size": 12948,
+      "sha": "760f8ba5aa187cc6bcc52b7f88459d9b35d3b320",
+      "license": "所有者原创 / 已授权公开"
+    },
+    {
+      "path": "assets/models/g/SM_Ammo_556.glb",
+      "name": "SM_Ammo_556",
+      "category": "g",
+      "type": "model",
+      "size": 16288,
+      "sha": "f26aecc992a6b86a450c116ed6f93a5c1ac415ac",
+      "license": "所有者原创 / 已授权公开"
+    },
+    {
+      "path": "assets/models/b/SM_Apartment_Laundry_4F.glb",
+      "name": "SM_Apartment_Laundry_4F",
+      "category": "b",
+      "type": "model",
+      "size": 180284,
+      "sha": "988038a4dbb27d671ea6f8de001f7d0a5723ddf5",
+      "license": "所有者原创 / 已授权公开"
+    },
+    {
+      "path": "assets/models/w/SM_ATT_Mag_DMR_ExtQuickDraw.glb",
+      "name": "SM_ATT_Mag_DMR_ExtQuickDraw",
+      "category": "w",
+      "type": "model",
+      "size": 23732,
+      "sha": "0c1db82b3c543ba5ee8379067c73775761c72581",
+      "license": "所有者原创 / 已授权公开"
+    },
+    {
+      "path": "assets/models/i/desk_steel_01.glb",
+      "name": "desk_steel_01",
+      "category": "i",
+      "type": "model",
+      "size": 20648,
+      "sha": "6bea2976f964d87102fd9570c34f28d32447c2dd",
+      "license": "所有者原创 / 已授权公开"
+    },
+    {
+      "path": "assets/models/p/SM_BrickPallet_Stack.glb",
+      "name": "SM_BrickPallet_Stack",
+      "category": "p",
+      "type": "model",
+      "size": 92760,
+      "sha": "772012a00a69cae9838f8e7b935c42a867926f9d",
+      "license": "所有者原创 / 已授权公开"
+    },
+    {
+      "path": "assets/models/b/SM_Apartment_Loggia_3F.glb",
+      "name": "SM_Apartment_Loggia_3F",
+      "category": "b",
+      "type": "model",
+      "size": 131812,
+      "sha": "09a8b7dfb973860b39df1cba3869a89b55f82a2e",
+      "license": "所有者原创 / 已授权公开"
+    },
+    {
+      "path": "assets/models/g/SM_Ammo_762.glb",
+      "name": "SM_Ammo_762",
+      "category": "g",
+      "type": "model",
+      "size": 16344,
+      "sha": "8307c8b7eb9338d6ea26b2623d06d0ef6e5cba39",
+      "license": "所有者原创 / 已授权公开"
+    },
+    {
+      "path": "assets/models/i/dresser_mirror_01.glb",
+      "name": "dresser_mirror_01",
+      "category": "i",
+      "type": "model",
+      "size": 29012,
+      "sha": "b54245b681f8a57c3909d32df532ba01f73cd950",
+      "license": "所有者原创 / 已授权公开"
+    },
+    {
+      "path": "assets/models/w/SM_ATT_Mag_DMR_Extended.glb",
+      "name": "SM_ATT_Mag_DMR_Extended",
+      "category": "w",
+      "type": "model",
+      "size": 11828,
+      "sha": "45e2288817367848c112dbc303ff1bdc2dc5cdf2",
+      "license": "所有者原创 / 已授权公开"
+    },
+    {
+      "path": "assets/models/b/SM_Apartment_Maisonette_3F.glb",
+      "name": "SM_Apartment_Maisonette_3F",
+      "category": "b",
+      "type": "model",
+      "size": 141764,
+      "sha": "6fc397bbdd151cb36156d9e6156a2cbf32e96296",
+      "license": "所有者原创 / 已授权公开"
+    },
+    {
+      "path": "assets/models/p/SM_BurnBarrel.glb",
+      "name": "SM_BurnBarrel",
+      "category": "p",
+      "type": "model",
+      "size": 12884,
+      "sha": "3bfe7f080525805fed5ad6e2f3d553a604384e0b",
+      "license": "所有者原创 / 已授权公开"
+    },
+    {
+      "path": "assets/models/p/SM_CableSpool_Wood_Flat.glb",
+      "name": "SM_CableSpool_Wood_Flat",
+      "category": "p",
+      "type": "model",
+      "size": 24312,
+      "sha": "e307f18bcca93d0f855ee9e0a6f7d1a97ad8706c",
+      "license": "所有者原创 / 已授权公开"
+    },
+    {
+      "path": "assets/models/i/drinks_fridge_01.glb",
+      "name": "drinks_fridge_01",
+      "category": "i",
+      "type": "model",
+      "size": 66496,
+      "sha": "0b983b6703b90ac5bc2bf62c3c1e2fdf871a4c22",
+      "license": "所有者原创 / 已授权公开"
+    },
+    {
+      "path": "assets/models/g/SM_Ammo_9mm.glb",
+      "name": "SM_Ammo_9mm",
+      "category": "g",
+      "type": "model",
+      "size": 12980,
+      "sha": "fadc99d1aaf55b9d5165345bdcf7343456b5e16b",
+      "license": "所有者原创 / 已授权公开"
+    },
+    {
+      "path": "assets/models/g/SM_Backpack_Lv1.glb",
+      "name": "SM_Backpack_Lv1",
+      "category": "g",
+      "type": "model",
+      "size": 32044,
+      "sha": "27c167c2909f1b31503cb6086ace60d4b10b0702",
+      "license": "所有者原创 / 已授权公开"
+    },
+    {
+      "path": "assets/models/w/SM_ATT_Mag_DMR_QuickDraw.glb",
+      "name": "SM_ATT_Mag_DMR_QuickDraw",
+      "category": "w",
+      "type": "model",
+      "size": 13000,
+      "sha": "51ccabb29cc0a049dcd94a8c914f9fb188bb6a98",
+      "license": "所有者原创 / 已授权公开"
+    },
+    {
+      "path": "assets/models/b/SM_Apartment_Point_7F.glb",
+      "name": "SM_Apartment_Point_7F",
+      "category": "b",
+      "type": "model",
+      "size": 324300,
+      "sha": "70edcf94e2220f274c79313940410112184e1920",
+      "license": "所有者原创 / 已授权公开"
+    },
+    {
+      "path": "assets/models/w/SM_ATT_Mag_Pistol_Extended.glb",
+      "name": "SM_ATT_Mag_Pistol_Extended",
+      "category": "w",
+      "type": "model",
+      "size": 8200,
+      "sha": "2845b7f6615f247d9fd17ccac5b47a82e103ed27",
+      "license": "所有者原创 / 已授权公开"
+    },
+    {
+      "path": "assets/models/i/exam_table_01.glb",
+      "name": "exam_table_01",
+      "category": "i",
+      "type": "model",
+      "size": 21220,
+      "sha": "d460a521306b89a596d88e259946bd7e9d006e68",
+      "license": "所有者原创 / 已授权公开"
+    },
+    {
+      "path": "assets/models/p/SM_CableSpool_Wood_Standing.glb",
+      "name": "SM_CableSpool_Wood_Standing",
+      "category": "p",
+      "type": "model",
+      "size": 25592,
+      "sha": "8e5dee40da8dac0ac08cf83a22ffe0c2af32f61d",
+      "license": "所有者原创 / 已授权公开"
+    },
+    {
+      "path": "assets/models/i/filing_cabinet_01.glb",
+      "name": "filing_cabinet_01",
+      "category": "i",
+      "type": "model",
+      "size": 13448,
+      "sha": "55bda2af813c02e43e8a877bf02650e01224abf8",
+      "license": "所有者原创 / 已授权公开"
+    },
+    {
+      "path": "assets/models/g/SM_Backpack_Lv2.glb",
+      "name": "SM_Backpack_Lv2",
+      "category": "g",
+      "type": "model",
+      "size": 37760,
+      "sha": "d9daebecb2075f4a88e1af76ebdefaa016f06b59",
+      "license": "所有者原创 / 已授权公开"
+    },
+    {
+      "path": "assets/models/b/SM_Apartment_Ring_3F.glb",
+      "name": "SM_Apartment_Ring_3F",
+      "category": "b",
+      "type": "model",
+      "size": 196136,
+      "sha": "ac97b6c061a8c43b7f5c4ab92cd8fd5a5feb2394",
+      "license": "所有者原创 / 已授权公开"
+    },
+    {
+      "path": "assets/models/b/SM_Apartment_Ruin_3F.glb",
+      "name": "SM_Apartment_Ruin_3F",
+      "category": "b",
+      "type": "model",
+      "size": 73820,
+      "sha": "0864bdd75bd2495d578debe675c50b30aaeee1f3",
+      "license": "所有者原创 / 已授权公开"
+    },
+    {
+      "path": "assets/models/w/SM_ATT_Mag_SMG_ExtQuickDraw.glb",
+      "name": "SM_ATT_Mag_SMG_ExtQuickDraw",
+      "category": "w",
+      "type": "model",
+      "size": 22172,
+      "sha": "511e7b42146a6a5dcdcc5e4611effdcf7decc73b",
+      "license": "所有者原创 / 已授权公开"
+    },
+    {
+      "path": "assets/models/p/SM_Cactus_Barrel.glb",
+      "name": "SM_Cactus_Barrel",
+      "category": "p",
+      "type": "model",
+      "size": 18672,
+      "sha": "c500fdfec83725a18bbd39cb6bce81632cf28112",
+      "license": "所有者原创 / 已授权公开"
+    },
+    {
+      "path": "assets/models/i/floor_lamp_01.glb",
+      "name": "floor_lamp_01",
+      "category": "i",
+      "type": "model",
+      "size": 14016,
+      "sha": "8b91a733dc9ff6de6fddb60d4e933554e42fd409",
+      "license": "所有者原创 / 已授权公开"
+    },
+    {
+      "path": "assets/models/g/SM_Backpack_Lv3.glb",
+      "name": "SM_Backpack_Lv3",
+      "category": "g",
+      "type": "model",
+      "size": 54420,
+      "sha": "30b5090a4d384bf2204af9bcf2c283ddd01b70c3",
+      "license": "所有者原创 / 已授权公开"
+    },
+    {
+      "path": "assets/models/p/SM_Cactus_Cholla.glb",
+      "name": "SM_Cactus_Cholla",
+      "category": "p",
+      "type": "model",
+      "size": 202620,
+      "sha": "92617c791308fa3968233fb846ea262268b26d3a",
+      "license": "所有者原创 / 已授权公开"
+    },
+    {
+      "path": "assets/models/b/SM_Apartment_Slab_6F.glb",
+      "name": "SM_Apartment_Slab_6F",
+      "category": "b",
+      "type": "model",
+      "size": 323508,
+      "sha": "bb4941cd85bd2a214c2c9bd37d408ef6d658b13e",
+      "license": "所有者原创 / 已授权公开"
+    },
+    {
+      "path": "assets/models/w/SM_ATT_Mag_SMG_Extended.glb",
+      "name": "SM_ATT_Mag_SMG_Extended",
+      "category": "w",
+      "type": "model",
+      "size": 10452,
+      "sha": "18ebfaf0a0f27f5285018242ee9d329d855e54c2",
+      "license": "所有者原创 / 已授权公开"
+    },
+    {
+      "path": "assets/models/g/SM_Bandage.glb",
+      "name": "SM_Bandage",
+      "category": "g",
+      "type": "model",
+      "size": 10004,
+      "sha": "5534d4868c34e3047b47eeaa2de622794b3a9e0a",
+      "license": "所有者原创 / 已授权公开"
+    },
+    {
+      "path": "assets/models/i/floor_mattress_01.glb",
+      "name": "floor_mattress_01",
+      "category": "i",
+      "type": "model",
+      "size": 23692,
+      "sha": "ac02ea67b3cc70758b9661871997e87481a4e49c",
+      "license": "所有者原创 / 已授权公开"
+    },
+    {
+      "path": "assets/models/w/SM_ATT_Mag_SMG_QuickDraw.glb",
+      "name": "SM_ATT_Mag_SMG_QuickDraw",
+      "category": "w",
+      "type": "model",
+      "size": 11616,
+      "sha": "2bf946b36ebf4a8f702f52616ad6fc52e6238678",
+      "license": "所有者原创 / 已授权公开"
+    },
+    {
+      "path": "assets/models/p/SM_Cactus_Hedgehog.glb",
+      "name": "SM_Cactus_Hedgehog",
+      "category": "p",
+      "type": "model",
+      "size": 81936,
+      "sha": "75e3f3a173e25ce5d7521ce4b2c7ae33c2ba4836",
+      "license": "所有者原创 / 已授权公开"
+    },
+    {
+      "path": "assets/models/b/SM_Apartment_Stepped_3F.glb",
+      "name": "SM_Apartment_Stepped_3F",
+      "category": "b",
+      "type": "model",
+      "size": 116852,
+      "sha": "f45e08f67a064c6ef2966cc9628116a43fb1d9b5",
+      "license": "所有者原创 / 已授权公开"
+    },
+    {
+      "path": "assets/models/i/fridge_retro_01.glb",
+      "name": "fridge_retro_01",
+      "category": "i",
+      "type": "model",
+      "size": 20692,
+      "sha": "4bf7adddc9be2cd88c6c94bcc57c06a98ecf74d4",
+      "license": "所有者原创 / 已授权公开"
+    },
+    {
+      "path": "assets/models/g/SM_EnergyDrink.glb",
+      "name": "SM_EnergyDrink",
+      "category": "g",
+      "type": "model",
+      "size": 10000,
+      "sha": "097fea9ea1eb241e0afb179b1514f46537a0d137",
+      "license": "所有者原创 / 已授权公开"
+    },
+    {
+      "path": "assets/models/w/SM_ATT_PinpointRD_RedDot.glb",
+      "name": "SM_ATT_PinpointRD_RedDot",
+      "category": "w",
+      "type": "model",
+      "size": 13808,
+      "sha": "0a53cd954f5790b9f6b9c9309cb2a220fdcc1d47",
+      "license": "所有者原创 / 已授权公开"
+    },
+    {
+      "path": "assets/models/b/SM_Apartment_Terraces_4F.glb",
+      "name": "SM_Apartment_Terraces_4F",
+      "category": "b",
+      "type": "model",
+      "size": 144808,
+      "sha": "cdf6fde40dbb6f7bc9282c9bd69e8454b767a56a",
+      "license": "所有者原创 / 已授权公开"
+    },
+    {
+      "path": "assets/models/p/SM_Cactus_Ocotillo.glb",
+      "name": "SM_Cactus_Ocotillo",
+      "category": "p",
+      "type": "model",
+      "size": 103284,
+      "sha": "64c58f95f74115d5beb3fd756aca959c60394cfe",
+      "license": "所有者原创 / 已授权公开"
+    },
+    {
+      "path": "assets/models/i/gas_cylinder_01.glb",
+      "name": "gas_cylinder_01",
+      "category": "i",
+      "type": "model",
+      "size": 15844,
+      "sha": "42252d273463f93d4587ef075ef4168991f46026",
+      "license": "所有者原创 / 已授权公开"
+    },
+    {
+      "path": "assets/models/p/SM_Cactus_OrganPipe.glb",
+      "name": "SM_Cactus_OrganPipe",
+      "category": "p",
+      "type": "model",
+      "size": 116360,
+      "sha": "af3f44163ac3bf62a00527777b5e218ccfc8cde4",
+      "license": "所有者原创 / 已授权公开"
+    },
+    {
+      "path": "assets/models/g/SM_FirstAidKit.glb",
+      "name": "SM_FirstAidKit",
+      "category": "g",
+      "type": "model",
+      "size": 17480,
+      "sha": "82ba98dd82f731703c82ce5b56fd0bbc5983c00d",
+      "license": "所有者原创 / 已授权公开"
+    },
+    {
+      "path": "assets/models/w/SM_ATT_ProngFH_FlashHider.glb",
+      "name": "SM_ATT_ProngFH_FlashHider",
+      "category": "w",
+      "type": "model",
+      "size": 7800,
+      "sha": "6551110861ffa31745639a1740c28a5278d84f96",
+      "license": "所有者原创 / 已授权公开"
+    },
+    {
+      "path": "assets/models/b/SM_Apartment_Tower_9F.glb",
+      "name": "SM_Apartment_Tower_9F",
+      "category": "b",
+      "type": "model",
+      "size": 374832,
+      "sha": "59cefd0128c1307995f56c2724bb04759d737c0f",
+      "license": "所有者原创 / 已授权公开"
+    },
+    {
+      "path": "assets/models/g/SM_Flashbang.glb",
+      "name": "SM_Flashbang",
+      "category": "g",
+      "type": "model",
+      "size": 19124,
+      "sha": "a15a082a9f64621658603a1d2ad93dd8cf5842b4",
+      "license": "所有者原创 / 已授权公开"
+    },
+    {
+      "path": "assets/models/w/SM_ATT_QuickMag40_ExtMag.glb",
+      "name": "SM_ATT_QuickMag40_ExtMag",
+      "category": "w",
+      "type": "model",
+      "size": 10908,
+      "sha": "48984e8d1c85b82ff476a532245f3616ffed740c",
+      "license": "所有者原创 / 已授权公开"
+    },
+    {
+      "path": "assets/models/p/SM_Cactus_PricklyPear.glb",
+      "name": "SM_Cactus_PricklyPear",
+      "category": "p",
+      "type": "model",
+      "size": 41120,
+      "sha": "f23873eb2210f0cee4aed729fcee2c4af081e182",
+      "license": "所有者原创 / 已授权公开"
+    },
+    {
+      "path": "assets/models/i/gas_stove_01.glb",
+      "name": "gas_stove_01",
+      "category": "i",
+      "type": "model",
+      "size": 30824,
+      "sha": "e70807fb37592d83120d4557af5ab06c408d0925",
+      "license": "所有者原创 / 已授权公开"
+    },
+    {
+      "path": "assets/models/i/hospital_bed_01.glb",
+      "name": "hospital_bed_01",
+      "category": "i",
+      "type": "model",
+      "size": 35340,
+      "sha": "3d8f0a38a42781d2046fb0f5bb6eb23faaa37116",
+      "license": "所有者原创 / 已授权公开"
+    },
+    {
+      "path": "assets/models/b/SM_Apartment_TwinStair_3F.glb",
+      "name": "SM_Apartment_TwinStair_3F",
+      "category": "b",
+      "type": "model",
+      "size": 193504,
+      "sha": "1fd1ac83725c6d42b031a2e1481f5ee62e986bd9",
+      "license": "所有者原创 / 已授权公开"
+    },
+    {
+      "path": "assets/models/g/SM_FragGrenade.glb",
+      "name": "SM_FragGrenade",
+      "category": "g",
+      "type": "model",
+      "size": 21776,
+      "sha": "2f6d28e5c881d07886717ab21cbb9f17ea43eb08",
+      "license": "所有者原创 / 已授权公开"
+    },
+    {
+      "path": "assets/models/w/SM_ATT_Raptor8x_Scope.glb",
+      "name": "SM_ATT_Raptor8x_Scope",
+      "category": "w",
+      "type": "model",
+      "size": 21992,
+      "sha": "39feb1409be4a2fdffe86b416a4a4fb93051344c",
+      "license": "所有者原创 / 已授权公开"
+    },
+    {
+      "path": "assets/models/b/SM_Apartment_UCourt_3F.glb",
+      "name": "SM_Apartment_UCourt_3F",
+      "category": "b",
+      "type": "model",
+      "size": 170904,
+      "sha": "c9d44a69d3d6c725d4b0a92b3024b3f77bfd943d",
+      "license": "所有者原创 / 已授权公开"
+    },
+    {
+      "path": "assets/models/p/SM_Cactus_Saguaro.glb",
+      "name": "SM_Cactus_Saguaro",
+      "category": "p",
+      "type": "model",
+      "size": 38560,
+      "sha": "9e8f28ff694c02028b42c5d4f7bc21d06ffc7bd4",
+      "license": "所有者原创 / 已授权公开"
+    },
+    {
+      "path": "assets/models/i/kitchen_sink_cabinet_01.glb",
+      "name": "kitchen_sink_cabinet_01",
+      "category": "i",
+      "type": "model",
+      "size": 31704,
+      "sha": "59bcaa857e20c721a40539bb8bfcca969bda9f31",
+      "license": "所有者原创 / 已授权公开"
+    },
+    {
+      "path": "assets/models/g/SM_FuelCan.glb",
+      "name": "SM_FuelCan",
+      "category": "g",
+      "type": "model",
+      "size": 25832,
+      "sha": "8f92c6fe8cbbc03d6e4d5b375d86726816803ef7",
+      "license": "所有者原创 / 已授权公开"
+    },
+    {
+      "path": "assets/models/p/SM_Cactus_Saguaro_Skeleton.glb",
+      "name": "SM_Cactus_Saguaro_Skeleton",
+      "category": "p",
+      "type": "model",
+      "size": 34536,
+      "sha": "016452fa709ef3cab7dec5cfbe050a47a76ff64b",
+      "license": "所有者原创 / 已授权公开"
+    },
+    {
+      "path": "assets/models/w/SM_ATT_TacStock.glb",
+      "name": "SM_ATT_TacStock",
+      "category": "w",
+      "type": "model",
+      "size": 12116,
+      "sha": "225f7dbf83ac89ce4ff5e8496e3df9ed92a10f71",
+      "license": "所有者原创 / 已授权公开"
+    },
+    {
+      "path": "assets/models/g/SM_GhillieSuit.glb",
+      "name": "SM_GhillieSuit",
+      "category": "g",
+      "type": "model",
+      "size": 56552,
+      "sha": "01daeb213935bdabc03effd216a95ee47beabc62",
+      "license": "所有者原创 / 已授权公开"
+    },
+    {
+      "path": "assets/models/b/SM_Apartment_Walkup_4F.glb",
+      "name": "SM_Apartment_Walkup_4F",
+      "category": "b",
+      "type": "model",
+      "size": 176868,
+      "sha": "ac9b029ea8fcec9f39d435bf00af150f1e6194fc",
+      "license": "所有者原创 / 已授权公开"
+    },
+    {
+      "path": "assets/models/w/SM_ATT_VG1_VerticalGrip.glb",
+      "name": "SM_ATT_VG1_VerticalGrip",
+      "category": "w",
+      "type": "model",
+      "size": 9776,
+      "sha": "5582f4449d52b3dff382449d07eb01682c610de1",
+      "license": "所有者原创 / 已授权公开"
+    },
+    {
+      "path": "assets/models/p/SM_CamoNet_Shelter.glb",
+      "name": "SM_CamoNet_Shelter",
+      "category": "p",
+      "type": "model",
+      "size": 19616,
+      "sha": "57b8e3f91abd3f467a1386465074de5e8dd53a03",
+      "license": "所有者原创 / 已授权公开"
+    },
+    {
+      "path": "assets/models/i/low_table_01.glb",
+      "name": "low_table_01",
+      "category": "i",
+      "type": "model",
+      "size": 16888,
+      "sha": "9930e1183df87f77cfa28cae911debb77fdd61bb",
+      "license": "所有者原创 / 已授权公开"
+    },
+    {
+      "path": "assets/models/b/SM_Bakery_2F.glb",
+      "name": "SM_Bakery_2F",
+      "category": "b",
+      "type": "model",
+      "size": 65964,
+      "sha": "8c361afd43ef7eedd7b961e170b0042994cf0996",
+      "license": "所有者原创 / 已授权公开"
+    },
+    {
+      "path": "assets/models/i/medicine_cabinet_01.glb",
+      "name": "medicine_cabinet_01",
+      "category": "i",
+      "type": "model",
+      "size": 46660,
+      "sha": "3cd462e450f7a51aaef5f08936ab8173a9061bd0",
+      "license": "所有者原创 / 已授权公开"
+    },
+    {
+      "path": "assets/models/g/SM_Helmet_Lv1.glb",
+      "name": "SM_Helmet_Lv1",
+      "category": "g",
+      "type": "model",
+      "size": 44964,
+      "sha": "d7c321ddde45ebf29d1f024818736944266d8399",
+      "license": "所有者原创 / 已授权公开"
+    },
+    {
+      "path": "assets/models/b/SM_Barn_Wood.glb",
+      "name": "SM_Barn_Wood",
+      "category": "b",
+      "type": "model",
+      "size": 25516,
+      "sha": "8166855b3e0431c0cc818fdcb2e5a6252b990203",
+      "license": "所有者原创 / 已授权公开"
+    },
+    {
+      "path": "assets/models/p/SM_CampChairs_Cooler.glb",
+      "name": "SM_CampChairs_Cooler",
+      "category": "p",
+      "type": "model",
+      "size": 12016,
+      "sha": "6a3e702c3c4402a7291538893b3004ae9b47e501",
+      "license": "所有者原创 / 已授权公开"
+    },
+    {
+      "path": "assets/models/w/SM_WPN_Anvil_LMG.glb",
+      "name": "SM_WPN_Anvil_LMG",
+      "category": "w",
+      "type": "model",
+      "size": 68400,
+      "sha": "0b609ca5e07268a32e3dc4238a6d5840fb5c66f1",
+      "license": "所有者原创 / 已授权公开"
+    },
+    {
+      "path": "assets/models/g/SM_Helmet_Lv2.glb",
+      "name": "SM_Helmet_Lv2",
+      "category": "g",
+      "type": "model",
+      "size": 66536,
+      "sha": "85ec0ea8e82cf8c6e9e3664429312b1c7d2190ed",
+      "license": "所有者原创 / 已授权公开"
     }
   ]
 }
