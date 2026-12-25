@@ -1,0 +1,26 @@
+{
+  "sourceRevision": "5044f15b963348353399dd4ef0a1c9e675caed96",
+  "totalModels": 656,
+  "totalAssetFiles": 1846,
+  "transferredFiles": 5,
+  "entries": [
+    {
+      "path": "assets/models/c/hand-short-l.glb",
+      "name": "hand-short-l",
+      "category": "c",
+      "type": "model",
+      "size": 411744,
+      "sha": "6f6410ab353545d8897085d7d15ef6eca8d16d39",
+      "license": "CC0 来源 + 原创纹理"
+    },
+    {
+      "path": "assets/models/c/hand-short-r.glb",
+      "name": "hand-short-r",
+      "category": "c",
+      "type": "model",
+      "size": 411768,
+      "sha": "1c2acf4fbd4a91566057d5f504b544be7fb146da",
+      "license": "CC0 来源 + 原创纹理"
+    }
+  ]
+}
