@@ -2,7 +2,7 @@
   "sourceRevision": "5044f15b963348353399dd4ef0a1c9e675caed96",
   "totalModels": 656,
   "totalAssetFiles": 1846,
-  "transferredFiles": 5,
+  "transferredFiles": 115,
   "entries": [
     {
       "path": "assets/models/c/hand-short-l.glb",
@@ -21,6 +21,123 @@
       "size": 411768,
       "sha": "1c2acf4fbd4a91566057d5f504b544be7fb146da",
       "license": "CC0 来源 + 原创纹理"
+    },
+    {
+      "path": "assets/models/b/SM_AdobeFort.glb",
+      "name": "SM_AdobeFort",
+      "category": "b",
+      "type": "model",
+      "size": 95064,
+      "sha": "cbb3b3e8ecf4750c56652ff212399cd628eadfc9",
+      "license": "所有者原创 / 已授权公开"
+    },
+    {
+      "path": "assets/models/b/SM_AdobeHouse.glb",
+      "name": "SM_AdobeHouse",
+      "category": "b",
+      "type": "model",
+      "size": 33836,
+      "sha": "5ddedb5805498f08a2a1940838161b17fcfb5622",
+      "license": "所有者原创 / 已授权公开"
+    },
+    {
+      "path": "assets/models/b/SM_AdobeRuin.glb",
+      "name": "SM_AdobeRuin",
+      "category": "b",
+      "type": "model",
+      "size": 25284,
+      "sha": "0f9a6078a2e0d82b0904749a6a27f64c1145ab34",
+      "license": "所有者原创 / 已授权公开"
+    },
+    {
+      "path": "assets/models/b/SM_AirfieldTower.glb",
+      "name": "SM_AirfieldTower",
+      "category": "b",
+      "type": "model",
+      "size": 58920,
+      "sha": "e9d9b59669099f3286a0219ad5d97bb31d91ad6b",
+      "license": "所有者原创 / 已授权公开"
+    },
+    {
+      "path": "assets/models/b/SM_AirportTerminal_Small.glb",
+      "name": "SM_AirportTerminal_Small",
+      "category": "b",
+      "type": "model",
+      "size": 65140,
+      "sha": "fba538ddfdde66f3730732742b4f8e5128f8452b",
+      "license": "所有者原创 / 已授权公开"
+    },
+    {
+      "path": "assets/models/c/Soldier_Anim.glb",
+      "name": "Soldier_Anim",
+      "category": "c",
+      "type": "model",
+      "size": 561076,
+      "sha": "5fe1b8a7ac16895a8440e5ffb65ae43faf04af0e",
+      "license": "所有者原创 / 已授权公开"
+    },
+    {
+      "path": "assets/models/i/equipment_rack_01.glb",
+      "name": "equipment_rack_01",
+      "category": "i",
+      "type": "model",
+      "size": 101456,
+      "sha": "3c02c44c8c22325b527725194b117ba44b1f63f1",
+      "license": "所有者原创 / 已授权公开"
+    },
+    {
+      "path": "assets/models/i/office_chair_01.glb",
+      "name": "office_chair_01",
+      "category": "i",
+      "type": "model",
+      "size": 29876,
+      "sha": "aa8cc411dbb9043d6367c7d7cbb7380ae8499bf7",
+      "license": "所有者原创 / 已授权公开"
+    },
+    {
+      "path": "assets/models/p/SM_Agave_Clump.glb",
+      "name": "SM_Agave_Clump",
+      "category": "p",
+      "type": "model",
+      "size": 44664,
+      "sha": "83682790a136e48cb1f42ce793f20cf0ce030b83",
+      "license": "所有者原创 / 已授权公开"
+    },
+    {
+      "path": "assets/models/p/SM_Aloe_Clump.glb",
+      "name": "SM_Aloe_Clump",
+      "category": "p",
+      "type": "model",
+      "size": 80436,
+      "sha": "443b3bcbad20e54b7e032f94ce6bbb235ef2a66c",
+      "license": "所有者原创 / 已授权公开"
+    },
+    {
+      "path": "assets/models/v/SM_CargoTruck01.glb",
+      "name": "SM_CargoTruck01",
+      "category": "v",
+      "type": "model",
+      "size": 62940,
+      "sha": "4a8695c021b12d7bf99b665afee3a74b96d05474",
+      "license": "所有者原创 / 已授权公开"
+    },
+    {
+      "path": "assets/models/v/SM_DirtBike01.glb",
+      "name": "SM_DirtBike01",
+      "category": "v",
+      "type": "model",
+      "size": 72920,
+      "sha": "5438eaae27b7fe09f93bcf5e318a4f7d74316340",
+      "license": "所有者原创 / 已授权公开"
+    },
+    {
+      "path": "assets/models/v/SM_DuneBuggy01.glb",
+      "name": "SM_DuneBuggy01",
+      "category": "v",
+      "type": "model",
+      "size": 106856,
+      "sha": "ec912b7c2c55b8bc6ba122a3164459a071bda1cf",
+      "license": "所有者原创 / 已授权公开"
     }
   ]
 }
